@@ -40,6 +40,20 @@
 </head>
 
 <body class="index-page">
+  
+    <div class="loader"></div>
+      <script>
+    // Hide loader when page is fully loaded
+    window.addEventListener('load', () => {
+      document.querySelector('.loader').style.display = 'none';
+      document.getElementById('content').style.display = 'block';
+    });
+  </script>
+  
+  <div class="shape" style="top: 100px; left: 50px;"></div>
+<div class="shape" style="top: 200px; left: 150px;"></div>
+<div class="shape" style="top: 300px; left: 250px;"></div>
+
 
   <header id="header" class="header d-flex align-items-center fixed-top">
     <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
